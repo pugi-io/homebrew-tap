@@ -8,9 +8,9 @@
 class Pugi < Formula
   desc "AI product team in your terminal: describe a site or an app, Pugi builds it"
   homepage "https://pugi.io"
-  url "https://registry.npmjs.org/@pugi/cli/-/cli-2.0.0-beta.7.tgz"
-  version "2.0.0-beta.7"
-  sha256 "0601516914e4f756f8a7ab8292125194b34560dfa3f375552e1ef079fd1d632f"
+  url "https://registry.npmjs.org/@pugi/cli/-/cli-2.0.0-beta.9.tgz"
+  version "2.0.0-beta.9"
+  sha256 "5a1626d33f1e8733da409376d20da9829c5a2dda56f928008581e2ddfd8a5104"
 
   depends_on "node"
 

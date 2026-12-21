@@ -6,7 +6,7 @@ Homebrew tap for [Pugi](https://pugi.io): an AI product team in your terminal.
 
 ```bash
 brew install pugi-io/tap/pugi
-pugi --version        # Pugi 2.0.0-beta.7
+pugi --version        # Pugi 2.0.0-beta.9
 pugi login
 ```
 
